@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+
+message: "If you use this leaderboard or dataset in your research, please cite it as below."
+
+authors:
+
+- name: "Zhehao Tan, Yihan Jiao, Dan Yang"
+
+title: "RagQALeaderboard: A Comprehensive Leaderboard for RAG-based Medical Question Answering"
+
+version: 1.0.0
+
+date-released: 2026-01-27
+
+url: "https://github.com/AQ-MedAI/RagQALeaderboard"
+
+repository-code: "https://github.com/AQ-MedAI/RagQALeaderboard"
+
+keywords:
+
+  - medical-ai
+
+  - retrieval-augmented-generation
+
+  - rag
+
+  - evaluation
+
+  - leaderboard
+
+license: Apache-2.0
