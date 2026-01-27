@@ -193,6 +193,20 @@ The final retrieval pool was constructed by merging all golden and noise documen
 - **`config/default_prompt_config.json`**: General configuration file.
 
 ---
+## Cite Us
+
+```
+@misc{RagQALeaderboard2026,
+  author = {AQ-MedAI},
+  title = {RagQALeaderboard: A Comprehensive Leaderboard for RAG-based Medical Question Answering},
+  year = {2026},
+  publisher = {GitHub},
+  journal = {GitHub repository},
+  howpublished = {\url{https://github.com/AQ-MedAI/RagQALeaderboard}}
+}
+```
+
+---
 
 ## 🧪 Testing
 
